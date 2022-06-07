@@ -26,4 +26,7 @@ Additional Features:
 ### Hosting Rentals
 * Users can create and host a rental
 
+### Wishlists
+* Users can create and save favorite rentals to wishlists
+
 
