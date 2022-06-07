@@ -22,11 +22,11 @@
 * Rating and reviews are displayed for each rental 
 
 
-Additional Features: 
-### Hosting Rentals
+### Additional Features: 
+Hosting Rentals
 * Users can create and host a rental
 
-### Wishlists
+Wishlists
 * Users can create and save favorite rentals to wishlists
 
 
