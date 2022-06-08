@@ -4,23 +4,24 @@
 * Users can login with demo account to view site
 
 ### 2. Rental listing display
-* Each rental listing displays the name, rating, and location
+* Each rental listing displays the name, rental type, rating, and location
 * Displays collage of photos
-* Additional Information: Host, description, guest count, minimum nights/stay, price/night, beds/baths, amenities, availability
+* Additional Information: Host, description, guest count, minimum nights/stay, price/night, beds/baths, amenities, calendar availability
 
 ### 3. Booking Reservations
 * Logged in users can make reservations 
-* Reservations will be saved to list of trips with relevant trip information (check-in/check-out dates, rental information, guests)
+* Reservations will be saved to list of reservations with reservation details (check-in/check-out dates, rental, total guests, total price)
 
 ### 4. Rental Location/GoogleMaps API
 * Each rental listing will display its location via GoogleMaps API
 
 ### 5. Rental Reviews
 * Users with past trips will be able to rate and review their past rentals
-* Rating and reviews are displayed for each rental 
+* Rating and reviews are displayed for each rental listing 
 
 ### 6. Browse rentals
-* Rentals are displayed by location by default (List and Map view) 
+* Rentals are displayed by location by default
+* Rentals can be displayed by list or map view
 
 ### 7. Search Rentals
 * Logged in users can browse through rentals list based on default search filters (location, timeframe, number of guests)  
