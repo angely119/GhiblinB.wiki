@@ -1,8 +1,8 @@
 ```
 {
-users: [],
-rentals: [],
-bookings: [],
-reviews: [],
-singleRental: {}
+  users: [],
+  rentals: [],
+  bookings: [],
+  reviews: [],
+  singleRental: {}
 }
