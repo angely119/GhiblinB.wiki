@@ -8,6 +8,8 @@ Component Organization:
 The following routes are defined in the `Routes` component:
 * `/`
     * `Home`
+    * `RentalIndex`
+        * `RentalIndexItem`
 * `/login`
     * `LoginForm`
 * `/signup`
@@ -18,13 +20,13 @@ The following routes are defined in the `Routes` component:
     * `BookingsIndex`
         * `BookingsIndexItem`
             * `CreateReviewForm`
-* `/rentals`
+* `/rentals/search`
     * `FilterMenu`
     * `RentalIndex`
         * `RentalIndexItem`
     * `Map`
 * `/rentals/:rentalId`
-    * `RentalShow`
+    * `RentalDetails`
         * `CreateBookingForm`
         * `Map`
         * `ReviewIndex`
