@@ -4,4 +4,4 @@ Welcome to the BnGhibli wiki!
 * [Schema](https://drawsql.app/personal-542/diagrams/bnghibli)
 * Sample State
 * [Backend Routes](https://github.com/angely119/BnGhibli/wiki/Backend-Routes)
-* Frontend Routes
+* [Frontend Routes](https://github.com/angely119/BnGhibli/wiki/Frontend-Routes)
