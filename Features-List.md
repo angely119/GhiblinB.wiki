@@ -9,9 +9,8 @@
 * Additional Information: Host, description, guest count, minimum nights/stay, price/night, beds/baths, amenities, calendar availability
 
 ### 3. Booking Reservations
-* Logged in users can make reservations 
-* Users can only make reservations if selected timeframe is available
-* Reservations will be saved to list of reservations with reservation details (check-in/check-out dates, rental, total guests, total price)
+* Logged in users can make reservations if selected timeframe is available
+* Reservations will be saved to list with reservation details (check-in/check-out dates, rental, total guests, total price)
 
 ### 4. Rental Location/GoogleMaps API
 * Each rental listing will display its location via GoogleMaps API
