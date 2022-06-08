@@ -18,7 +18,7 @@
 * `GET /api/bookings/:id` - Returns a booking
 * `POST /api/rentals/:rental_id/bookings` - Creates a booking for a rental
 * `PUT /api/bookings/:id` - Edits a booking
-* `DELETE /api/bookings` - Removes a booking
+* `DELETE /api/bookings/:id` - Removes a booking
 
 ### `reviews`
 * `GET /api/reviews` - Returns relevant reviews for a rental (filtered by `data`/`params`)
