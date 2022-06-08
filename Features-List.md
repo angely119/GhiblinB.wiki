@@ -21,16 +21,5 @@
 
 ### 6. Browse and search Rentals
 * Rentals are displayed by list view
-* Logged in users can browse through rentals list based on default search filters (location, timeframe, number of guests)  
-* Additional search filters include: price range, number of bedrooms/bathrooms, property type, type of amenities
-
-### Additional Features: 
-Hosting Rentals:
-* Users can create and host a rental
-
-Wishlists:
-* Users can create and save favorite rentals to wishlists
-
-Browse Rentals:
-* Rentals can be displayed by list or map view
-
+* Users can browse through rental listings based on default search filters (location, timeframe)  
+* Additional search filters include: price range, number of bedrooms/bathrooms, rental type, type of amenities
