@@ -1,5 +1,5 @@
 Component Organization:
-* Root
-* * App
-* * * NavBar
-* * * Routes
+* `Root`
+    * `App`
+        * `NavBar`
+        * `Routes`
