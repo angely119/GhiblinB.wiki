@@ -22,4 +22,4 @@
 ### 6. Browse and search Rentals
 * Rentals are displayed by list view
 * Users can browse through rental listings based on default search filters (location, timeframe)  
-* Additional search filters include: price range, number of bedrooms/bathrooms, rental type, type of amenities
+* Additional search filters include: price range, rental type, number of bedrooms/bathrooms, type of amenities
