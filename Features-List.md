@@ -19,19 +19,18 @@
 * Users with past trips will be able to rate and review their past rentals
 * Rating and reviews are displayed for each rental listing 
 
-### 6. Browse rentals
-* Rentals are displayed by location by default
-* Rentals can be displayed by list or map view
-
-### 7. Search Rentals
+### 6. Browse and search Rentals
+* Rentals are displayed by list view
 * Logged in users can browse through rentals list based on default search filters (location, timeframe, number of guests)  
 * Additional search filters include: price range, number of bedrooms/bathrooms, property type, type of amenities
 
 ### Additional Features: 
-Hosting Rentals
+Hosting Rentals:
 * Users can create and host a rental
 
-Wishlists
+Wishlists:
 * Users can create and save favorite rentals to wishlists
 
+Browse Rentals:
+* Rentals can be displayed by list or map view
 
