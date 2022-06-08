@@ -14,17 +14,21 @@ The following routes are defined in the `Routes` component:
     * `SignUpForm`
 * `/users/:userId`
     * `UserProfile`
-        * `Bookings`
+* `/users/:userId/bookings`
+    * `BookingsIndex`
+        * `BookingsIndexItem`
+            * `CreateReviewForm`
 * `/rentals`
     * `FilterMenu`
     * `RentalIndex`
         * `RentalIndexItem`
+    * `Map`
 * `/rentals/:rentalId`
-    * `SingleRentalView`
+    * `RentalShow`
         * `CreateBookingForm`
+        * `Map`
         * `ReviewIndex`
             * `ReviewIndexItem`
-        * `CreateReviewForm`
 
 
 
