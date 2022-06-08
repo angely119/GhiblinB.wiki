@@ -1,1 +1,8 @@
-Sample State
+```
+{
+users: [],
+rentals: [],
+bookings: [],
+reviews: [],
+singleRental: {}
+}
