@@ -1,5 +1,5 @@
 ## HTML
-* `GET /` Express Static Middleware /public/index.html
+* `GET /` `express.static /public/`
 
 ## Authentication Routes
 * `POST /login` - User Login
