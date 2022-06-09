@@ -15,15 +15,15 @@
 
 ### `bookings`
 * `GET /api/bookings` Returns relevant bookings (filtered by `data`/`params`)
+* `POST /api/bookings/` - Creates a booking for a rental
 * `GET /api/bookings/:id` - Returns a booking
-* `POST /api/rentals/:rental_id/bookings` - Creates a booking for a rental
 * `PUT /api/bookings/:id` - Edits a booking
 * `DELETE /api/bookings/:id` - Removes a booking
 
 ### `reviews`
 * `GET /api/reviews` - Returns relevant reviews for a rental (filtered by `data`/`params`)
+* `POST /api/reviews` - Creates a review for a rental
 * `GET /api/reviews/:id` - Returns a review
-* `POST /api//rentals/:rental_id/reviews` - Creates a review for a rental
 * `PUT /api/reviews/:id` - Edits a review
 * `DELETE /api/reviews/:id` - Removes a review 
 
